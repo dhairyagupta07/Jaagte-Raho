@@ -1,0 +1,14 @@
+{
+  "name": "jaagte-raho",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Jaagte Raho — overnight adversarial test-hardening crew.",
+  "scripts": {
+    "test:target": "npm --prefix target test",
+    "test:crew": "npm --prefix crew test",
+    "build": "npm --prefix crew run build",
+    "cli": "node crew/dist/cli/jaagte-raho.js",
+    "plug-test": "bash scripts/plug-test.sh"
+  }
+}
